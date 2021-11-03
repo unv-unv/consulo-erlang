@@ -2,6 +2,9 @@
 	<id>org.jetbrains.erlang</id>
 	<version>SNAPSHOT</version>
 	<category>Custom Languages</category>
+	<tags>
+		<tag>custom.language</tag>
+	</tags>
 	<vendor email="sergey.ignatov@jetbrains.com">Sergey Ignatov</vendor>
 	<name>Erlang</name>
 
