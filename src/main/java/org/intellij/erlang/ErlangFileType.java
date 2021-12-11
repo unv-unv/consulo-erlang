@@ -16,11 +16,12 @@
 
 package org.intellij.erlang;
 
+import com.intellij.openapi.fileTypes.LanguageFileType;
+import consulo.localize.LocalizeValue;
+import consulo.ui.image.Image;
+
 import javax.annotation.Nonnull;
 import javax.annotation.Nullable;
-
-import com.intellij.openapi.fileTypes.LanguageFileType;
-import consulo.ui.image.Image;
 
 public class ErlangFileType extends LanguageFileType {
   public static ErlangFileType MODULE = new ErlangFileType();
@@ -34,14 +35,14 @@ public class ErlangFileType extends LanguageFileType {
 
   @Nonnull
   @Override
-  public String getName() {
+  public String getId() {
     return "Erlang";
   }
 
   @Nonnull
   @Override
-  public String getDescription() {
-    return "Erlang";
+  public LocalizeValue getDescription() {
+    return LocalizeValue.localizeTODO("Erlang");
   }
 
   @Nonnull
@@ -58,14 +59,14 @@ public class ErlangFileType extends LanguageFileType {
   public static class HrlFileType extends ErlangFileType {
     @Nonnull
     @Override
-    public String getName() {
+    public String getId() {
       return "Erlang Header";
     }
 
     @Nonnull
     @Override
-    public String getDescription() {
-      return "Erlang/OTP Header File";
+    public LocalizeValue getDescription() {
+      return LocalizeValue.localizeTODO("Erlang/OTP Header File");
     }
 
     @Nonnull
@@ -83,14 +84,14 @@ public class ErlangFileType extends LanguageFileType {
   public static class AppFileType extends ErlangFileType {
     @Nonnull
     @Override
-    public String getName() {
+    public String getId() {
       return "Erlang/OTP app";
     }
 
     @Nonnull
     @Override
-    public String getDescription() {
-      return "Erlang/OTP Application Resource File";
+    public LocalizeValue getDescription() {
+      return LocalizeValue.localizeTODO("Erlang/OTP Application Resource File");
     }
 
     @Nonnull
@@ -108,14 +109,14 @@ public class ErlangFileType extends LanguageFileType {
   public static class ErlangTermsFileType extends ErlangFileType {
     @Nonnull
     @Override
-    public String getName() {
+    public String getId() {
       return "Erlang Terms";
     }
 
     @Nonnull
     @Override
-    public String getDescription() {
-      return "Erlang Terms File";
+    public LocalizeValue getDescription() {
+      return LocalizeValue.localizeTODO("Erlang Terms File");
     }
 
     @Nonnull
