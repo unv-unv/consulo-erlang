@@ -1,4 +1,4 @@
-<consulo-plugin>
+<consulo-plugin url="https://github.com/consulo/consulo-erlang">
 	<id>org.jetbrains.erlang</id>
 	<version>SNAPSHOT</version>
 	<category>Custom Languages</category>
